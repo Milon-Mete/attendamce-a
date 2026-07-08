@@ -1,0 +1,6 @@
+{
+  "name": "Attendance Tracker",
+  "description": "Attendance tracker app with face image and location validation, offline mode, manager dashboard and data export.",
+  "requestFramePermissions": ["geolocation", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
